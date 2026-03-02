@@ -1,0 +1,28 @@
+# Foundry build output
+cache/
+out/
+broadcast/
+
+# Dependencies
+lib/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.pyd
+build/
+broadcast/
+cache/
+out/
+node_modules/
+data/plans/*.json
+!data/plans/.gitkeep

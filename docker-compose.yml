@@ -1,0 +1,23 @@
+services:
+  proxy-factory-api:
+    build: .
+    container_name: smart-contract-proxy-factory
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./config:/app/config:ro
+      - ./data:/app/data
+
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    container_name: smart-contract-proxy-factory-prometheus
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    depends_on:
+      - proxy-factory-api

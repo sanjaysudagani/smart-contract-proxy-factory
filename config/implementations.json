@@ -1,0 +1,9 @@
+[
+  {
+    "name": "ManagedTreasuryVault",
+    "version": "1.0.0",
+    "contract_path": "src/ManagedTreasuryVault.sol",
+    "initializer_signature": "initialize(address,address,address,string,string)",
+    "notes": "Cloneable treasury module with owner and operator roles, payout routing, pausing, and metadata updates."
+  }
+]

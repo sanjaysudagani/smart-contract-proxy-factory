@@ -1,0 +1,28 @@
+{
+  "deployments": [
+    {
+      "factory_address": "0xF000000000000000000000000000000000000001",
+      "implementation_address": "0x1111111111111111111111111111111111111111",
+      "creator_address": "0x2222222222222222222222222222222222222222",
+      "owner_address": "0x3333333333333333333333333333333333333333",
+      "operator_address": "0x4444444444444444444444444444444444444444",
+      "payout_address": "0x5555555555555555555555555555555555555555",
+      "user_salt": "team-alpha-mainnet",
+      "vault_name": "Team Alpha Treasury",
+      "metadata_uri": "ipfs://team-alpha",
+      "label": "team-alpha-vault"
+    },
+    {
+      "factory_address": "0xF000000000000000000000000000000000000001",
+      "implementation_address": "0x1111111111111111111111111111111111111111",
+      "creator_address": "0x2222222222222222222222222222222222222222",
+      "owner_address": "0x6666666666666666666666666666666666666666",
+      "operator_address": "0x7777777777777777777777777777777777777777",
+      "payout_address": "0x8888888888888888888888888888888888888888",
+      "user_salt": "team-beta-mainnet",
+      "vault_name": "Team Beta Treasury",
+      "metadata_uri": "ipfs://team-beta",
+      "label": "team-beta-vault"
+    }
+  ]
+}
